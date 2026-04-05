@@ -1,0 +1,27 @@
+# Data files — never commit contact data to public repos
+*.xlsx
+*.xls
+*.csv
+*.json
+
+# Exception: keep example schema files
+!examples/schema-example.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
